@@ -47,9 +47,8 @@ font-size: 24px;
     }
 }
 
-@media screen and (max-width: 360px){
+@media screen and (max-width: 480px){
     .cards{
-        display: grid;
         grid-template-columns: 1fr;
     }
 }
