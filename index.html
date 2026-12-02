@@ -29,21 +29,30 @@
                 <h1>Каталог учебных ресурсов</h1>
                 <p class="hero-description">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minima, atque sit odio inventore in veniam quos quam cupiditate perferendis labore.</p>
                 <div class="filter">
-                    <select class="filter-block">
-                        <option>HTML</option>
-                        <option>CSS</option>
-                        <option>JavaScript</option>
-                        <option>React</option>
-                        <option>Python</option>
-                    </select>
-                    <select class="filter-block">
-                        <option>Начальный</option>
-                        <option>Средний</option>
-                        <option>Продвинутый</option>
-                    </select>
+                    <div class="category-filter">
+                        <label for="category">Категория</label>
+                        <select id="category" class="filter-block">
+                            <option>HTML</option>
+                            <option>CSS</option>
+                            <option>JavaScript</option>
+                            <option>React</option>
+                            <option>Python</option>
+                        </select>
+                    </div>
+                    <div class="level-filter">
+
+                        <label for="level">Уровень </label>
+                        <select id="level" class="filter-block">
+                            <option>Начальный</option>
+                            <option>Средний</option>
+                            <option>Продвинутый</option>
+                        </select>
+                    </div>
                     <button class="search">Найти</button>
                 </div>
-
+                <p class="filter-notice">
+                    Демонстрационные фильтры, поиск пока не работает
+                </p>
             </section>
             <section class="card-section">
                 <div class="cards">
@@ -53,7 +62,6 @@
                         <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos in nostrum fuga odit voluptates harum et nisi dolorem, doloremque aut.</p>
                     </div>
                     <div class="product_card">
-                        <span class="badge">новый</span>
                         <h3>JavaScript</h3>
                         <p class="category">Начальный</p>
                         <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos in nostrum fuga odit voluptates harum et nisi dolorem, doloremque aut.</p>
