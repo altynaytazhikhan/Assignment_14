@@ -16,14 +16,27 @@ section h1{
 .filter{
     display: flex;
     background-color: white;
-    width: 650px;
+    max-width: 950px;
     justify-content: center;
-    gap: 20px;
+    align-items: center;
+    gap: 30px;
     padding: 10px 30px;
     border-radius: 50px;
     margin-top: 40px;
     margin-left: auto;
     margin-right: auto;
+}
+
+.category-filter{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.level-filter{
+    display: flex;
+    gap: 10px;
+    align-items: center;
 }
 
 .filter-block{
@@ -41,6 +54,11 @@ section h1{
     color: black;
 }
 
+.filter-notice{
+    color: red;
+    margin-top: 20px;
+}
+
 @media (max-width: 768px){
     section h1{
         font-size: 36px;
@@ -50,11 +68,17 @@ section h1{
         width: 100%;
         max-width: 650px;
         gap: 10px;
-        padding: 10px 15px;
+        padding: 15px 10px;
+        align-items: flex-start;
+
     }
 
     .filter-block {
         padding: 10px;
+    }
+
+    .filter-block option{
+        font-size: 12px;
     }
 
     .search {
